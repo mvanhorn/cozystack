@@ -1,10 +1,10 @@
 {
   "builtin default modules": "37797182e8d68f531f8892e4899cf8d12f9bdc90a45d0d5d55bf1580305c3046",
   "builtin module opt-out": "37797182e8d68f531f8892e4899cf8d12f9bdc90a45d0d5d55bf1580305c3046",
-  "factory automatic GPU modules": "0c50d0b1313762dc0224d0608bab913c1f4e075843384c2c18a5bc66a5a129ab",
+  "factory automatic GPU modules": "2f3ab49011575998487ef3af46fa5be199791b960755c28d24c3b726eb098a38",
   "factory defaults": "9a13988a74a42ed30d73ab0035b54058edc883bc6df38eaf4aa53a826c6d0518",
   "factory explicit module parameters": "7ab0d873462ea734718b99a038b204528bcd7d6ff595d5ba3ee280916a8a636f",
-  "factory module opt-out on GPU": "ca3006dd2ca387774d986cdb714e13c369c2d55f4aa17f8b0742889d7cb19dc7",
+  "factory module opt-out on GPU": "2d9f55555d7fd578758989db3f7cbd0a95e3e8bb62eee28acf45e31491f4839f",
   "factory selected image overrides": "18b0db1569829c8c5659729a8590dfbeac5bf8381b1624a37ae907cb155398a3",
   "factory stored v1.13.12 defaults": "9a13988a74a42ed30d73ab0035b54058edc883bc6df38eaf4aa53a826c6d0518",
   "factory stored v1.13.6 defaults": "142cc1f700fe9c4923eae71828fc944ec08fd1d36024411105befd20c4cc54a8",
