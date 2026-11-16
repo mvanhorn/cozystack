@@ -1,0 +1,17 @@
+{
+  "builtin default modules": "37797182e8d68f531f8892e4899cf8d12f9bdc90a45d0d5d55bf1580305c3046",
+  "builtin module opt-out": "37797182e8d68f531f8892e4899cf8d12f9bdc90a45d0d5d55bf1580305c3046",
+  "factory automatic GPU modules": "0c50d0b1313762dc0224d0608bab913c1f4e075843384c2c18a5bc66a5a129ab",
+  "factory defaults": "9a13988a74a42ed30d73ab0035b54058edc883bc6df38eaf4aa53a826c6d0518",
+  "factory explicit module parameters": "7ab0d873462ea734718b99a038b204528bcd7d6ff595d5ba3ee280916a8a636f",
+  "factory module opt-out on GPU": "ca3006dd2ca387774d986cdb714e13c369c2d55f4aa17f8b0742889d7cb19dc7",
+  "factory selected image overrides": "18b0db1569829c8c5659729a8590dfbeac5bf8381b1624a37ae907cb155398a3",
+  "factory stored v1.13.12 defaults": "9a13988a74a42ed30d73ab0035b54058edc883bc6df38eaf4aa53a826c6d0518",
+  "factory stored v1.13.6 defaults": "142cc1f700fe9c4923eae71828fc944ec08fd1d36024411105befd20c4cc54a8",
+  "proxmox absent modules": "f1c1a0c97b5d0e3d71e69b89e6b20d2f0420eaf07a08d486548619bbf3dba140",
+  "proxmox empty modules with registry mirrors": "8e1015191d5cc02245dee1c7e7946d2b65487f7449e77667c3a3b36a95952a5a",
+  "proxmox explicit modules": "a61782afa878e7757ac1dbaa3504436f99690693acb52762c64e4669bf18d1c1",
+  "proxmox stored v1.13.12 defaults": "223ba474c72f8c82f633f4f5226394adda788296d3d82d7adf0cc0301a9e8f0c",
+  "proxmox stored v1.13.6 defaults": "f6465f2c1dd4f3e818653c7e09cba55587ea8fc11f0fb835c075a29cd9d1159f",
+  "separate mirror import trust installer reachability": "eb31d452fe20ae19d34c8c83e23b59585df2d328e35553925d540f1091c73de9"
+}
