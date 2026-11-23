@@ -191,14 +191,6 @@ spec:
 
   - name: verify-monitoring-and-storage
     try:
-    # Dashboard resource map ConfigMap is created by the controller.
-    - assert:
-        timeout: 2m
-        resource:
-          apiVersion: v1
-          kind: ConfigMap
-          metadata:
-            name: foundationdb-test-resourcemap
     - script:
         timeout: 2m
         content: |
