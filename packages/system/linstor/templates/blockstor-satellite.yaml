@@ -251,6 +251,19 @@ spec:
             - --stream-tls-cert-file=/etc/blockstor/stream-tls/tls.crt
             - --stream-tls-key-file=/etc/blockstor/stream-tls/tls.key
             - --stream-tls-ca-file=/etc/blockstor/stream-tls/ca.crt
+            {{- /*
+               The flag exists from blockstor 0.4.0-alpha.18 on, and an
+               older satellite exits on a flag it does not know, so it is
+               left out for a tag that names an older release. A tag that
+               is not a version is taken to be a newer build. */}}
+            {{- $satVersion := .Values.blockstorSatellite.image.tag | toString | splitList "@" | first }}
+            {{- $actKnown := true }}
+            {{- if regexMatch "^v?[0-9]+\\.[0-9]+\\.[0-9]+(-[0-9A-Za-z.-]+)?$" $satVersion }}
+            {{- $actKnown = semverCompare ">=0.4.0-alpha.18" $satVersion }}
+            {{- end }}
+            {{- if and .Values.blockstorSatellite.stalledResyncAct $actKnown }}
+            - --drbd-workaround-stalled-resync-act
+            {{- end }}
           env:
             - name: NODE_NAME
               valueFrom: {fieldRef: {fieldPath: spec.nodeName}}
